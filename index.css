@@ -513,21 +513,28 @@ span {
   color: var(--main-color);
 }
 
-.info-item h3 {
-  font-size: 1.8rem;
-  margin-bottom: 5px;
+
+
+/* FIX CONTACT INFORMATION ALIGNMENT */
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 900px;
+  margin: 30px auto;
 }
 
-.info-item p,
-.info-item a {
-  font-size: 1.4rem;
-  color: var(--text-color);
-  text-decoration: none;
-  overflow-wrap: anywhere;
+.contact-info > h3 {
+  grid-column: 1 / -1;
+  text-align: left;
+  margin-bottom: 10px;
 }
 
-.info-item a:hover {
-  color: var(--main-color);
+.info-item {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 @media (max-width: 600px) {
@@ -536,82 +543,6 @@ span {
   }
 }
 
-
-
-/* =========================
-   FOOTER
-========================= */
-
-.footer {
-  padding: 3rem 9%;
-  text-align: center;
-  background: var(--bg-color);
-}
-
-.footer p {
-  font-size: 1.5rem;
-  color: #cccccc;
-  margin-top: 1rem;
-}
-
-
-/* =========================
-   SCROLL ANIMATION
-========================= */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-
-.reveal.show {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
-@media (max-width: 1200px) {
-  section {
-    padding: 10rem 8%;
-  }
-
-  .header {
-    padding: 2.5rem 6%;
-  }
-
-  .navbar a {
-    margin-left: 2rem;
-  }
-
-  .home {
-    gap: 5rem;
-  }
-}
-
-@media (max-width: 991px) {
-  html {
-    font-size: 55%;
-  }
-
-  .gradient-btn {
-    display: none;
-  }
-
-  .services-container,
-  .projects-container {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  #menu-icon {
-    display: block;
-  }
 
   .navbar {
     position: absolute;
